@@ -17,6 +17,9 @@ Cursor, VS Code or any MCP client.
 
 ## Setup in one step (Claude Code)
 
+**Requirements:** Git, Python 3.11+, and [Claude Code](https://claude.com/claude-code).
+Node.js is needed only for the JavaScript, TypeScript and Python language servers.
+
 1. Open a terminal **in your project folder** and start Claude Code: `claude`
 2. Copy the prompt below, paste it, and press Enter.
 3. When it says it's done, restart Claude Code (`/exit`, then `claude`). Now ask anything about your code.
